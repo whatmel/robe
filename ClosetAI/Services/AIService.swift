@@ -155,11 +155,15 @@ class AIService {
                 }
             }
 
-            if outerwear.isEmpty == false {
-                for i in 0..<min(3, suggestions.count) {
-                    var suggestion = suggestions[i]
-                    suggestion.itemIds.append(contentsOf: [outerwear.first!.id])
-                    suggestions[i] = suggestion
+            if !outerwear.isEmpty {
+                let outerwearId = outerwear.first!.id
+                suggestions = suggestions.prefix(3).map { suggestion in
+                    OutfitSuggestion(
+                        title: suggestion.title,
+                        description: suggestion.description,
+                        itemIds: suggestion.itemIds + [outerwearId],
+                        matchReason: suggestion.matchReason
+                    )
                 }
             }
 
@@ -374,6 +378,6 @@ struct OutfitSuggestion: Identifiable, Codable {
     let id = UUID()
     let title: String
     let description: String
-    let itemIds: [UUID]
+    var itemIds: [UUID]
     let matchReason: String
 }

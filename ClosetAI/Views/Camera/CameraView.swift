@@ -44,17 +44,17 @@ struct CameraView: View {
             }
             .sheet(isPresented: $showingImagePicker) {
                 ImagePicker(image: $selectedImage, sourceType: .photoLibrary)
-                    .onChange(of: selectedImage) { _, newValue in
-                        if newValue != nil {
-                            detectColors(from: newValue!)
+                    .onChange(of: selectedImage) { newValue in
+                        if let newValue = newValue {
+                            detectColors(from: newValue)
                         }
                     }
             }
             .sheet(isPresented: $showingCamera) {
                 CameraPicker(image: $selectedImage)
-                    .onChange(of: selectedImage) { _, newValue in
-                        if newValue != nil {
-                            detectColors(from: newValue!)
+                    .onChange(of: selectedImage) { newValue in
+                        if let newValue = newValue {
+                            detectColors(from: newValue)
                         }
                     }
             }
@@ -69,7 +69,7 @@ struct CameraView: View {
         }
     }
 
-    private var imagePreviewSection(image: UIImage) -> some View {
+    private func imagePreviewSection(image: UIImage) -> some View {
         VStack(spacing: AppSpacing.md) {
             Image(uiImage: image)
                 .resizable()
@@ -181,7 +181,7 @@ struct CameraView: View {
                     .foregroundColor(AppColors.textPrimary)
                     .cornerRadius(12)
                 }
-                .onChange(of: selectedItem) { _, newValue in
+                .onChange(of: selectedItem) { newValue in
                     Task {
                         if let data = try? await newValue?.loadTransferable(type: Data.self),
                            let image = UIImage(data: data) {
