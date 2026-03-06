@@ -1,0 +1,552 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 63;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		1058809F24561EF17FFE7F08 /* ItemDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB02643B9C3CCC275792B16F /* ItemDetailView.swift */; };
+		21F484E9909FF469FEAD6D21 /* AIService.swift in Sources */ = {isa = PBXBuildFile; fileRef = F0976BAC799EB44B5C332CF2 /* AIService.swift */; };
+		226B37F2AC24609BEE404487 /* WearRecord.swift in Sources */ = {isa = PBXBuildFile; fileRef = E46A6B0DC013201307B96358 /* WearRecord.swift */; };
+		2EFEA25EF9669A615F406A51 /* ClothingItem.swift in Sources */ = {isa = PBXBuildFile; fileRef = BDDE2C3BF4986C55992D957F /* ClothingItem.swift */; };
+		32B3BDDDE20F20F381676F4B /* ClosetItemView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F8307BC31AE74BFCAC0CB433 /* ClosetItemView.swift */; };
+		41873A5A28ABE200081EB237 /* Kingfisher in Frameworks */ = {isa = PBXBuildFile; productRef = 8E02A5A83D2DB2786DA436A9 /* Kingfisher */; };
+		457853065CB6FF4BBF0982D2 /* Constants.swift in Sources */ = {isa = PBXBuildFile; fileRef = FC2998D9063693D94F41FBFB /* Constants.swift */; };
+		4B06FB2F4D6666BD168928DC /* ClosetView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6E20FC44E1F2AFB178E40311 /* ClosetView.swift */; };
+		52BE800CDB56FFC69E65A682 /* OutfitsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7E7CE86E982CFD82137A26FD /* OutfitsView.swift */; };
+		5FBEFC189B0A2F9463242119 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 144DE7E870BABDA73675B8A3 /* ContentView.swift */; };
+		65341F9A11B3461BB1D35730 /* OutfitCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = 72F43BC7F44532ECEAC31349 /* OutfitCard.swift */; };
+		732DA7DF6A14F978D09FED68 /* SuggestionsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 506631EE50A5311B65BEC822 /* SuggestionsView.swift */; };
+		8032D704110C156245A44EE7 /* Extensions.swift in Sources */ = {isa = PBXBuildFile; fileRef = F9A102E705A83EC0F7CD5933 /* Extensions.swift */; };
+		86BBD3F04BB084FFEE83FDBC /* SQLite in Frameworks */ = {isa = PBXBuildFile; productRef = C7272C9823201913B73323FC /* SQLite */; };
+		87B0751718E5F1904991DDA8 /* VisionService.swift in Sources */ = {isa = PBXBuildFile; fileRef = C3F41FC9CD456862F09FD1CA /* VisionService.swift */; };
+		8FA1BD62C3C1953C22827CA9 /* SuggestionsViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 55C9C9280EB619DED87FB25C /* SuggestionsViewModel.swift */; };
+		9053F54DEC72D9A4E86A391F /* CategoryBadge.swift in Sources */ = {isa = PBXBuildFile; fileRef = 849ABC18E06BF203C406470F /* CategoryBadge.swift */; };
+		9BFA39768A3599EDE666DE62 /* ImageService.swift in Sources */ = {isa = PBXBuildFile; fileRef = EF37600131AD295C42FE290D /* ImageService.swift */; };
+		B0F58830265A8E837ED1D16B /* ClosetViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = A49E71282A957AC9F71E3A0E /* ClosetViewModel.swift */; };
+		B9ED7DF9B0AC0D0968D8C484 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 91EF540AC8EBAC470EF0C0A4 /* Assets.xcassets */; };
+		BF2A88591129C8FA0A0AB676 /* OutfitViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = FFF262E57161C85A7D274FEF /* OutfitViewModel.swift */; };
+		C55DCFD7EDEA2DDA890AB3BB /* ClosetAIApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3108D17A5D4C5DC30716F0E3 /* ClosetAIApp.swift */; };
+		E16534A73632E35F1D020788 /* SuggestionResultView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 25C07E502E536FD69667DDC2 /* SuggestionResultView.swift */; };
+		E826E0CB20F30E140A2F2421 /* CameraView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3EE4C1A90379992DDB0E3ABB /* CameraView.swift */; };
+		EF2C5511511CC5BC4B94421F /* DatabaseService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 87624B871C3B1D190C9C4730 /* DatabaseService.swift */; };
+		F6A54EA5BCB0D180B55FDAD6 /* Outfit.swift in Sources */ = {isa = PBXBuildFile; fileRef = 15C7BCA5037273A016B01293 /* Outfit.swift */; };
+		F89C42B84336482A26A63BC9 /* OutfitDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1D7B7A31793D30EDF5264F5C /* OutfitDetailView.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		144DE7E870BABDA73675B8A3 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		15C7BCA5037273A016B01293 /* Outfit.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Outfit.swift; sourceTree = "<group>"; };
+		1D7B7A31793D30EDF5264F5C /* OutfitDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OutfitDetailView.swift; sourceTree = "<group>"; };
+		25C07E502E536FD69667DDC2 /* SuggestionResultView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SuggestionResultView.swift; sourceTree = "<group>"; };
+		3108D17A5D4C5DC30716F0E3 /* ClosetAIApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClosetAIApp.swift; sourceTree = "<group>"; };
+		3EE4C1A90379992DDB0E3ABB /* CameraView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CameraView.swift; sourceTree = "<group>"; };
+		506631EE50A5311B65BEC822 /* SuggestionsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SuggestionsView.swift; sourceTree = "<group>"; };
+		54ADF322E54CCA75171D5E0B /* ClosetAI.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ClosetAI.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		55C9C9280EB619DED87FB25C /* SuggestionsViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SuggestionsViewModel.swift; sourceTree = "<group>"; };
+		6E20FC44E1F2AFB178E40311 /* ClosetView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClosetView.swift; sourceTree = "<group>"; };
+		72F43BC7F44532ECEAC31349 /* OutfitCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OutfitCard.swift; sourceTree = "<group>"; };
+		7E7CE86E982CFD82137A26FD /* OutfitsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OutfitsView.swift; sourceTree = "<group>"; };
+		849ABC18E06BF203C406470F /* CategoryBadge.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CategoryBadge.swift; sourceTree = "<group>"; };
+		87624B871C3B1D190C9C4730 /* DatabaseService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DatabaseService.swift; sourceTree = "<group>"; };
+		91EF540AC8EBAC470EF0C0A4 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		A49E71282A957AC9F71E3A0E /* ClosetViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClosetViewModel.swift; sourceTree = "<group>"; };
+		BB02643B9C3CCC275792B16F /* ItemDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ItemDetailView.swift; sourceTree = "<group>"; };
+		BDDE2C3BF4986C55992D957F /* ClothingItem.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClothingItem.swift; sourceTree = "<group>"; };
+		C3F41FC9CD456862F09FD1CA /* VisionService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VisionService.swift; sourceTree = "<group>"; };
+		E33346C2EDA7D9CC86BA8A77 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		E46A6B0DC013201307B96358 /* WearRecord.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WearRecord.swift; sourceTree = "<group>"; };
+		EF37600131AD295C42FE290D /* ImageService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ImageService.swift; sourceTree = "<group>"; };
+		F0976BAC799EB44B5C332CF2 /* AIService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AIService.swift; sourceTree = "<group>"; };
+		F8307BC31AE74BFCAC0CB433 /* ClosetItemView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClosetItemView.swift; sourceTree = "<group>"; };
+		F9A102E705A83EC0F7CD5933 /* Extensions.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Extensions.swift; sourceTree = "<group>"; };
+		FC2998D9063693D94F41FBFB /* Constants.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Constants.swift; sourceTree = "<group>"; };
+		FFF262E57161C85A7D274FEF /* OutfitViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OutfitViewModel.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		8EC3CA0811E586F835BA9BB3 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				86BBD3F04BB084FFEE83FDBC /* SQLite in Frameworks */,
+				41873A5A28ABE200081EB237 /* Kingfisher in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		0A9B4BFAFB5A2235558DFAD0 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				54ADF322E54CCA75171D5E0B /* ClosetAI.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		2DE6BF912E2F0EF1D155285F /* Utilities */ = {
+			isa = PBXGroup;
+			children = (
+				FC2998D9063693D94F41FBFB /* Constants.swift */,
+				F9A102E705A83EC0F7CD5933 /* Extensions.swift */,
+			);
+			path = Utilities;
+			sourceTree = "<group>";
+		};
+		2FC5DD0604B019A6B63D416E /* ClosetAI */ = {
+			isa = PBXGroup;
+			children = (
+				E33346C2EDA7D9CC86BA8A77 /* Info.plist */,
+				573B4C723CE4739DD9E43BDC /* App */,
+				5021F61001DB24F9237382D1 /* Models */,
+				BB5F02001DE0813FB2FA27D7 /* Resources */,
+				9814003558718FFC79348323 /* Services */,
+				2DE6BF912E2F0EF1D155285F /* Utilities */,
+				660BC0CEC65888A09BE8D037 /* ViewModels */,
+				E61B407ED97A9D468D11AA36 /* Views */,
+			);
+			path = ClosetAI;
+			sourceTree = "<group>";
+		};
+		5021F61001DB24F9237382D1 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				BDDE2C3BF4986C55992D957F /* ClothingItem.swift */,
+				15C7BCA5037273A016B01293 /* Outfit.swift */,
+				E46A6B0DC013201307B96358 /* WearRecord.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		51E58EF470EE785D535C77AA = {
+			isa = PBXGroup;
+			children = (
+				2FC5DD0604B019A6B63D416E /* ClosetAI */,
+				0A9B4BFAFB5A2235558DFAD0 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		573B4C723CE4739DD9E43BDC /* App */ = {
+			isa = PBXGroup;
+			children = (
+				3108D17A5D4C5DC30716F0E3 /* ClosetAIApp.swift */,
+				144DE7E870BABDA73675B8A3 /* ContentView.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		660BC0CEC65888A09BE8D037 /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				A49E71282A957AC9F71E3A0E /* ClosetViewModel.swift */,
+				FFF262E57161C85A7D274FEF /* OutfitViewModel.swift */,
+				55C9C9280EB619DED87FB25C /* SuggestionsViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		76BD6E422E2EDD4F060A9AF4 /* Camera */ = {
+			isa = PBXGroup;
+			children = (
+				3EE4C1A90379992DDB0E3ABB /* CameraView.swift */,
+			);
+			path = Camera;
+			sourceTree = "<group>";
+		};
+		7D8823C6B419C9D71999A7B4 /* Suggestions */ = {
+			isa = PBXGroup;
+			children = (
+				25C07E502E536FD69667DDC2 /* SuggestionResultView.swift */,
+				506631EE50A5311B65BEC822 /* SuggestionsView.swift */,
+			);
+			path = Suggestions;
+			sourceTree = "<group>";
+		};
+		8C4688FD2A4F2AFBA4A41BC8 /* Outfits */ = {
+			isa = PBXGroup;
+			children = (
+				1D7B7A31793D30EDF5264F5C /* OutfitDetailView.swift */,
+				7E7CE86E982CFD82137A26FD /* OutfitsView.swift */,
+			);
+			path = Outfits;
+			sourceTree = "<group>";
+		};
+		9814003558718FFC79348323 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				F0976BAC799EB44B5C332CF2 /* AIService.swift */,
+				87624B871C3B1D190C9C4730 /* DatabaseService.swift */,
+				EF37600131AD295C42FE290D /* ImageService.swift */,
+				C3F41FC9CD456862F09FD1CA /* VisionService.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		A2E9E2C56BFB201C78248F28 /* Components */ = {
+			isa = PBXGroup;
+			children = (
+				849ABC18E06BF203C406470F /* CategoryBadge.swift */,
+				72F43BC7F44532ECEAC31349 /* OutfitCard.swift */,
+			);
+			path = Components;
+			sourceTree = "<group>";
+		};
+		BB5F02001DE0813FB2FA27D7 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				91EF540AC8EBAC470EF0C0A4 /* Assets.xcassets */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		E61B407ED97A9D468D11AA36 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				76BD6E422E2EDD4F060A9AF4 /* Camera */,
+				F9E271DCB96CB5840C6E48D2 /* Closet */,
+				A2E9E2C56BFB201C78248F28 /* Components */,
+				8C4688FD2A4F2AFBA4A41BC8 /* Outfits */,
+				7D8823C6B419C9D71999A7B4 /* Suggestions */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		F9E271DCB96CB5840C6E48D2 /* Closet */ = {
+			isa = PBXGroup;
+			children = (
+				F8307BC31AE74BFCAC0CB433 /* ClosetItemView.swift */,
+				6E20FC44E1F2AFB178E40311 /* ClosetView.swift */,
+				BB02643B9C3CCC275792B16F /* ItemDetailView.swift */,
+			);
+			path = Closet;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		5F6C289BFB673B13D49B90FA /* ClosetAI */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 1A7EBA46ADE1C5D6FF81992C /* Build configuration list for PBXNativeTarget "ClosetAI" */;
+			buildPhases = (
+				D91C4E1D6ACDE90C72192AD2 /* Sources */,
+				9BE2A3DBDA193C360198FDB2 /* Resources */,
+				8EC3CA0811E586F835BA9BB3 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = ClosetAI;
+			packageProductDependencies = (
+				C7272C9823201913B73323FC /* SQLite */,
+				8E02A5A83D2DB2786DA436A9 /* Kingfisher */,
+			);
+			productName = ClosetAI;
+			productReference = 54ADF322E54CCA75171D5E0B /* ClosetAI.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		32809F1BE2F72E3290493730 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1500;
+				TargetAttributes = {
+					5F6C289BFB673B13D49B90FA = {
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = FE648179AC4BFD80E89AA361 /* Build configuration list for PBXProject "ClosetAI" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 51E58EF470EE785D535C77AA;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				D45D3E073EC0718E9D6B18E3 /* XCRemoteSwiftPackageReference "Kingfisher" */,
+				5B4A629F30D0FEF2B5442B00 /* XCRemoteSwiftPackageReference "SQLite" */,
+			);
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				5F6C289BFB673B13D49B90FA /* ClosetAI */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		9BE2A3DBDA193C360198FDB2 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B9ED7DF9B0AC0D0968D8C484 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		D91C4E1D6ACDE90C72192AD2 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				21F484E9909FF469FEAD6D21 /* AIService.swift in Sources */,
+				E826E0CB20F30E140A2F2421 /* CameraView.swift in Sources */,
+				9053F54DEC72D9A4E86A391F /* CategoryBadge.swift in Sources */,
+				C55DCFD7EDEA2DDA890AB3BB /* ClosetAIApp.swift in Sources */,
+				32B3BDDDE20F20F381676F4B /* ClosetItemView.swift in Sources */,
+				4B06FB2F4D6666BD168928DC /* ClosetView.swift in Sources */,
+				B0F58830265A8E837ED1D16B /* ClosetViewModel.swift in Sources */,
+				2EFEA25EF9669A615F406A51 /* ClothingItem.swift in Sources */,
+				457853065CB6FF4BBF0982D2 /* Constants.swift in Sources */,
+				5FBEFC189B0A2F9463242119 /* ContentView.swift in Sources */,
+				EF2C5511511CC5BC4B94421F /* DatabaseService.swift in Sources */,
+				8032D704110C156245A44EE7 /* Extensions.swift in Sources */,
+				9BFA39768A3599EDE666DE62 /* ImageService.swift in Sources */,
+				1058809F24561EF17FFE7F08 /* ItemDetailView.swift in Sources */,
+				F6A54EA5BCB0D180B55FDAD6 /* Outfit.swift in Sources */,
+				65341F9A11B3461BB1D35730 /* OutfitCard.swift in Sources */,
+				F89C42B84336482A26A63BC9 /* OutfitDetailView.swift in Sources */,
+				BF2A88591129C8FA0A0AB676 /* OutfitViewModel.swift in Sources */,
+				52BE800CDB56FFC69E65A682 /* OutfitsView.swift in Sources */,
+				E16534A73632E35F1D020788 /* SuggestionResultView.swift in Sources */,
+				732DA7DF6A14F978D09FED68 /* SuggestionsView.swift in Sources */,
+				8FA1BD62C3C1953C22827CA9 /* SuggestionsViewModel.swift in Sources */,
+				87B0751718E5F1904991DDA8 /* VisionService.swift in Sources */,
+				226B37F2AC24609BEE404487 /* WearRecord.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		874CE0275C86667967BC2C56 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = "";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				MARKETING_VERSION = 1.0.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.9;
+			};
+			name = Release;
+		};
+		AF41FA1C91B181A0B74B3097 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				DEVELOPMENT_TEAM = 9V7CH8DYAT;
+				INFOPLIST_FILE = ClosetAI/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.robe.closetai;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		C72F7F4042876458A7AACD95 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				MARKETING_VERSION = 1.0.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.9;
+			};
+			name = Debug;
+		};
+		EB8644F10F539E9ADBB579DC /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				DEVELOPMENT_TEAM = 9V7CH8DYAT;
+				INFOPLIST_FILE = ClosetAI/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.robe.closetai;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		1A7EBA46ADE1C5D6FF81992C /* Build configuration list for PBXNativeTarget "ClosetAI" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AF41FA1C91B181A0B74B3097 /* Debug */,
+				EB8644F10F539E9ADBB579DC /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		FE648179AC4BFD80E89AA361 /* Build configuration list for PBXProject "ClosetAI" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C72F7F4042876458A7AACD95 /* Debug */,
+				874CE0275C86667967BC2C56 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		5B4A629F30D0FEF2B5442B00 /* XCRemoteSwiftPackageReference "SQLite" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/stephencelis/SQLite.swift";
+			requirement = {
+				kind = exactVersion;
+				version = 0.14.1;
+			};
+		};
+		D45D3E073EC0718E9D6B18E3 /* XCRemoteSwiftPackageReference "Kingfisher" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/onevcat/Kingfisher";
+			requirement = {
+				kind = exactVersion;
+				version = 7.10.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		8E02A5A83D2DB2786DA436A9 /* Kingfisher */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = D45D3E073EC0718E9D6B18E3 /* XCRemoteSwiftPackageReference "Kingfisher" */;
+			productName = Kingfisher;
+		};
+		C7272C9823201913B73323FC /* SQLite */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 5B4A629F30D0FEF2B5442B00 /* XCRemoteSwiftPackageReference "SQLite" */;
+			productName = SQLite;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 32809F1BE2F72E3290493730 /* Project object */;
+}
